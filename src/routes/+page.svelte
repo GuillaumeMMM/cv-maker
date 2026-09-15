@@ -73,7 +73,7 @@
 							{/if}
 							<ul class="work-experience-points">
 								{#each experience.points as point}
-									<li>{point}</li>
+									<li>{@html point}</li>
 								{/each}
 							</ul>
 						</li>
@@ -100,6 +100,12 @@
 <style>
 	* {
 		font-family: 'IBM Plex Sans', 'system-ui', 'Arial';
+	}
+
+	:global {
+		a {
+			text-underline-offset: 2px;
+		}
 	}
 
 	h1,
@@ -168,7 +174,7 @@
 	.work-title,
 	.education-title {
 		font-weight: 400;
-		margin-top: 1.5rem;
+		margin-top: 1.25rem;
 		margin-bottom: 0.5rem;
 		font-size: 2rem;
 	}

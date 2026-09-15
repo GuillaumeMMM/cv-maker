@@ -43,5 +43,6 @@
 
 	main {
 		font-family: 'IBM Plex Sans', 'system-ui', 'Arial';
+		line-height: 1.5;
 	}
 </style>
